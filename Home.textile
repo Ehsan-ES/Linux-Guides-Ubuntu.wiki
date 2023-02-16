@@ -1,0 +1,14 @@
+Change access to root user on mariadb on Ubuntu : 
+
+sudo systemctl stop mariadb
+
+sudo systemctl stop mysql
+
+sudo systemctl set-environment MYSQLD_OPTS="--skip-grant-tables --skip-networking"
+
+sudo systemctl start mariadb
+
+sudo mysql -u root
+
+
+And Join..!!
